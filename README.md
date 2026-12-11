@@ -1,3 +1,9 @@
+> **This project is archived and no longer maintained.**
+>
+> I have archived this repository as I am no longer maintaining it. The Chrome extension is no longer on the Web Store, and I don't believe this method will work any more, nor is it really needed with modern Chrome.
+>
+> Andrew Spode
+
 # Oh no you didn't!
 
 Chrome has a habit of crashing, often for no real reason. When running a Kiosk, or Digital Signage - the ability the quickly reload the page is essential. This plugin does exactly that.
